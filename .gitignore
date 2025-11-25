@@ -30,3 +30,9 @@ dummy/
 
 real_secret.json
 virtual_secret.json
+
+## IDE
+.vscode
+.cursor
+.claude
+CLAUDE.md   
